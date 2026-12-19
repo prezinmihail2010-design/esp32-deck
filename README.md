@@ -13,6 +13,16 @@
 TFT 2.4″ на ST7789V. У матрицы разрешение 240×320, в пульте она стоит
 альбомно, поэтому интерфейс работает на холсте 320×240.
 
+<p align="center">
+  <a href="hardware/photos/front-angled.jpg">
+    <img src="hardware/photos/front-angled.jpg" alt="Собранный пульт esp32-Deck: вид спереди сбоку" width="300">
+  </a>
+  &nbsp;&nbsp;
+  <a href="hardware/photos/open-enclosure-electronics.jpg">
+    <img src="hardware/photos/open-enclosure-electronics.jpg" alt="Пульт esp32-Deck с открытой крышкой: электроника и проводка" width="530">
+  </a>
+</p>
+
 ## Что умеет
 
 - **Моторный фейдер** работает в обе стороны. Двигаешь ручку рукой — меняется
