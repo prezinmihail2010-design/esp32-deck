@@ -1,0 +1,46 @@
+# PlatformIO
+.pio/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Логи
+*.log
+
+# Рабочие файлы клиента. config.json и presets создаются при первом запуске;
+# у меня в них локальные пути и мои раскладки, поэтому в репозиторий им не надо.
+/pc_client/config.json
+/pc_client/presets/
+/pc_client/runtime_status.json
+/pc_client/idle_upload.mjpeg
+/pc_client/idle_upload_request.json
+/pc_client/idle_upload_status*.json
+/pc_client/.*.tmp
+/pc_client/.*.part
+
+# Старый отдельный конвертер: GUI давно конвертирует видео сам
+/pc_client/video_convert.py
+
+# Старые документы и черновики
+/docs/archive/
+/прошлая попытка/
+
+# Эта памятка по публикации нужна только локально
+/docs/GITHUB_PUBLISHING.md
+
+# Редакторы и ОС
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

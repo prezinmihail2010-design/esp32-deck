@@ -1,0 +1,15 @@
+# Custom 4 MB layout for the esp32-Deck controller:
+#   app0   - 576 KB application slot.  The current firmware is ~413 KB and
+#            there is no OTA update, so the old 1.875 MB slot was mostly unused.
+#   spiffs   - ~3.31 MB LittleFS data partition (label "spiffs" is what
+#              arduino-esp32 LittleFS.begin() looks up by default).  This is
+#              needed for a 320x240 JPEG-85 screensaver clip (10 FPS by
+#              default, FPS is selectable; at most 3,400,000 bytes).
+# The bootloader, partition table and OTA metadata keep their standard
+# offsets, so the regular "pio run -t upload" target flashes everything.
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x90000,
+spiffs,   data, spiffs,  0xA0000,  0x350000,
+coredump, data, coredump,0x3F0000, 0x10000,
